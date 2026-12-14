@@ -2,6 +2,13 @@ import * as THREE from 'three';
 import type { CollisionWorld } from '../player/collision';
 
 /** Easter eggs do canal, escondidos fora da ilha da cidade (só quem sai explorando acha). */
+/** emblema de cada easter egg (aparece ao lado do nome) */
+export const EMBLEMAS: Record<string, { icone: string; nome: string }> = {
+  posto: { icone: '⛽', nome: 'Sobrevivente do Posto 03:33' },
+  lab: { icone: '🧪', nome: 'Cientista do Laboratório' },
+  airdrop: { icone: '🪂', nome: 'Pegou o airdrop' },
+};
+export const emblemasValidos = (l: unknown): string[] => (Array.isArray(l) ? [...new Set(l.filter((x): x is string => typeof x === 'string' && x in EMBLEMAS))] : []);
 export interface Egg { id: string; titulo: string; texto: string; pos: THREE.Vector3; raio: number; }
 
 const mat = (color: number | string, extra: THREE.MeshStandardMaterialParameters = {}) => new THREE.MeshStandardMaterial({ color, roughness: 0.85, ...extra });

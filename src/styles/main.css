@@ -180,3 +180,29 @@ body.hide-ui .jump { display: none !important; }
 .chat input:focus { border-color: #a3e635; }
 .chat input.espera { border-color: #e5483b; }
 body.touch .chat { bottom: 150px; }
+
+#search-input, .panel input, .panel select { box-sizing: border-box; max-width: 100%; }
+.panel { box-sizing: border-box; }
+.tabs { display: flex; gap: 4px; background: rgba(255,255,255,.06); padding: 4px; border-radius: 12px; }
+.tabs button { flex: 1; border: 0; background: transparent; color: var(--muted); font: 600 14px Inter, system-ui; padding: 9px 6px; border-radius: 9px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+.tabs button[aria-selected="true"] { background: rgba(163,230,53,.18); color: var(--text); }
+.badge { min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: #e5483b; color: #fff; font: 700 11px Inter, system-ui; display: inline-flex; align-items: center; justify-content: center; }
+.badge.soft { background: rgba(255,255,255,.14); }
+.badge.soft:empty { display: none; }
+#btn-find .badge { margin-left: 6px; }
+#search-list mark { background: rgba(163,230,53,.35); color: inherit; border-radius: 3px; padding: 0 1px; }
+#search-list .info { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+#search-list .m { text-align: left; white-space: normal; }
+#search-list .acoes { display: flex; gap: 6px; flex-shrink: 0; }
+#search-list .acoes button { border: 1px solid var(--line); background: rgba(255,255,255,.06); color: var(--text); font: 600 13px Inter, system-ui; padding: 7px 10px; border-radius: 9px; cursor: pointer; white-space: nowrap; }
+#search-list .acoes button.pri { background: #a3e635; color: #17171a; border-color: #a3e635; }
+#search-list .acoes button:disabled { opacity: .55; cursor: default; }
+#search-list .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #a3e635; margin-right: 6px; vertical-align: middle; }
+#search-list li.secao { min-height: 0; padding: 10px 4px 2px; cursor: default; font: 700 11px Inter, system-ui; letter-spacing: .06em; color: var(--muted); text-transform: uppercase; }
+#search-list li.secao:hover { background: none; }
+
+.gate { position: fixed; inset: 0; z-index: 40; display: grid; place-items: center; background: radial-gradient(ellipse at 50% 40%, rgba(31,95,102,.55), rgba(10,12,14,.92)); backdrop-filter: blur(6px); padding: 16px; }
+.gate-card { position: static; transform: none; max-width: 440px; text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center; }
+.gate-card h2 { font-size: 34px; margin: 0; }
+.btn.discord.big { height: 54px; padding: 0 28px; font-size: 17px; border-radius: 14px; width: 100%; justify-content: center; }
+.btn.discord:disabled { opacity: .6; }

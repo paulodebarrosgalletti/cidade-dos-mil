@@ -36,7 +36,7 @@
       <span class="pill online" id="online-pill" hidden>0 online</span>
     </div>
     <div class="hud-right">
-      <button class="btn primary" id="btn-find"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Encontrar minha casa</span></button>
+      <button class="btn primary" id="btn-find"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Encontrar minha casa</span><span class="badge" id="find-badge" hidden></span></button>
       <button class="btn discord" id="btn-login" hidden><svg viewBox="0 0 24 24"><path d="M19.3 5.3A17 17 0 0 0 15 4l-.5 1a15 15 0 0 0-5 0L9 4a17 17 0 0 0-4.3 1.3C2 9.4 1.3 13.4 1.6 17.3A17 17 0 0 0 6.9 20l1.1-1.8c-.6-.2-1.2-.5-1.7-.9l.4-.3a12 12 0 0 0 10.6 0l.4.3c-.5.4-1.1.7-1.7.9l1.1 1.8a17 17 0 0 0 5.3-2.7c.4-4.5-.7-8.5-3.1-12zM8.7 15c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1zm6.6 0c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1z"/></svg><span>Entrar com Discord</span></button>
       <button class="btn icon" id="btn-logout" hidden aria-label="Sair"><svg viewBox="0 0 24 24"><path d="M10 5H5v14h5M15 8l4 4-4 4M19 12H9"/></svg></button>
       <button class="btn icon" id="btn-custom" title="Personalizar boneco (C)" aria-label="Personalizar boneco"><svg viewBox="0 0 24 24"><path d="M8 4l-5 3 2 4 2-1v10h10V10l2 1 2-4-5-3c-.5 1.5-2 2.5-4 2.5S8.5 5.5 8 4z"/></svg></button>
@@ -56,6 +56,16 @@
   <div id="aerial-hint" class="hint" hidden>Vista aérea · WASD para mover · arraste para girar · V para voltar</div>
   <div id="skip-hint" class="hint" hidden>Clique ou pressione qualquer tecla para pular</div>
 
+  <div id="gate" class="gate" hidden role="dialog" aria-labelledby="gate-title">
+    <div class="card gate-card">
+      <p class="eyebrow">Paulo Galletti · Laboratório</p>
+      <h2 id="gate-title">Cidade dos Mil</h2>
+      <p>Uma cidade com uma casa para cada pessoa da comunidade. Entre com o Discord para passear junto com a galera, conversar e adicionar amigos.</p>
+      <button class="btn discord big" id="gate-login" disabled><span id="gate-txt">Verificando…</span></button>
+      <p class="muted small">Usamos só o seu nome do Discord. Nada é publicado na sua conta.</p>
+    </div>
+  </div>
+
   <div id="welcome" class="card center" hidden role="dialog" aria-labelledby="welcome-title">
     <p class="eyebrow">Um presente para a comunidade</p>
     <h2 id="welcome-title">Bem-vindo à Cidade dos Mil</h2>
@@ -70,10 +80,15 @@
 
   <div id="search" class="panel" hidden role="dialog" aria-labelledby="search-title">
     <div class="panel-head">
-      <h2 id="search-title">Encontrar minha casa</h2>
+      <h2 id="search-title">Encontrar</h2>
       <button class="btn icon" id="search-close" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     </div>
-    <input id="search-input" type="search" placeholder="Digite seu apelido" autocomplete="off" spellcheck="false" aria-label="Apelido" />
+    <div class="tabs" role="tablist">
+      <button role="tab" data-aba="casas" aria-selected="true">Casas</button>
+      <button role="tab" data-aba="online" aria-selected="false">Online <span class="badge soft" id="tab-online-n"></span></button>
+      <button role="tab" data-aba="amigos" aria-selected="false">Amigos <span class="badge" id="tab-amigos-n" hidden></span></button>
+    </div>
+    <input id="search-input" type="search" placeholder="Apelido ou número da casa" autocomplete="off" spellcheck="false" aria-label="Apelido" />
     <ul id="search-list" role="listbox" aria-label="Resultados"></ul>
     <p id="search-empty" class="muted" hidden></p>
   </div>
