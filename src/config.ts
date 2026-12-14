@@ -13,6 +13,11 @@ export const CONFIG = {
     channelId: import.meta.env.VITE_YT_CHANNEL_ID ?? '',
     intervaloMinutos: 5,
   },
+  /** Multiplayer (Supabase Realtime). A chave publishable é pública por natureza; a secret NUNCA entra aqui. */
+  online: {
+    url: 'https://sjqyqqrjjlcrsjtrdslj.supabase.co',
+    anonKey: 'sb_publishable_jffpKh725ykwgBnDwoTgSw_VTLUzCNE',
+  },
   cores: {
     limao: '#a3e635',
     petroleo: '#1f5f66',

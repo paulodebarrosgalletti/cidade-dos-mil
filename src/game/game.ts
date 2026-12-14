@@ -5,6 +5,9 @@ import { buildSky, type Sky } from '../world/sky';
 import { LabelPool } from '../world/labels';
 import { groundHeight } from '../world/layout';
 import { GIFT_POS } from '../world/plaza';
+import { Eggs } from '../world/eggs';
+import { Online } from '../net/online';
+import { BLOQUEADOS } from '../data/bloqueio';
 import { Avatar, DEFAULT_OUTFIT, OUTFIT_OPTIONS, type Outfit } from '../player/avatar';
 import { Traffic } from '../world/traffic';
 import { startLiveSubscribers } from '../data/inscritos';
@@ -61,6 +64,10 @@ export class Game {
   private orbit: OrbitControls;
   private shot: { name: string; t: number; dur: number; f: (u: number) => [THREE.Vector3, THREE.Vector3] } | null = null;
   private cineSpeed = 1;
+  eggs!: Eggs;
+  online!: Online;
+  private eggAtual = '';
+  private toastT = 0;
   fps = { frames: 0, time: 0, value: 60, low: 0, downgraded: false };
   private searchSel = 0;
   private searchResults: ReturnType<typeof search> = [];
@@ -90,6 +97,11 @@ export class Game {
     this.traffic = new Traffic(this.scene, this.city.rings);
     this.celebration = new Celebration(GIFT_POS, new THREE.Vector3(0, 24, -14));
     this.celebration.onBurst = (x) => this.sfx.pop(x / 20);
+    this.eggs = new Eggs(this.scene, this.city.half, this.city.collision);
+    this.city.collision.bounds = this.city.half + 40;
+    this.online = new Online(this.scene, this.nomeSalvo(), () => this.avatar.outfit);
+    this.online.onCount = (n) => { const el = $('online-pill'); el.hidden = false; el.textContent = `${n} online`; };
+    this.online.start();
     this.scene.add(this.celebration.group);
 
     this.halo = new THREE.Mesh(new THREE.RingGeometry(1.0, 1.35, 40), new THREE.MeshBasicMaterial({ color: CONFIG.cores.limao, transparent: true, opacity: 0.85, depthWrite: false }));
@@ -134,6 +146,7 @@ export class Game {
     click('custom-done', () => this.closeCustom());
     click('custom-random', () => this.randomOutfit());
     this.buildCustomPanel();
+    { const dl = $('nomes-lista'); for (const m of this.data.members) if (!BLOQUEADOS.includes(m.displayName)) { const o = document.createElement('option'); o.value = m.displayName; dl.appendChild(o); } }
     startLiveSubscribers((n) => {
       const pill = $('subs-pill');
       pill.textContent = `${n.toLocaleString('pt-BR')} inscritos agora`;
@@ -240,6 +253,7 @@ export class Game {
     if (this.mode !== 'play') return;
     $('house-card').hidden = true;
     this.openModal('custom');
+    { let n = ''; try { n = localStorage.getItem('cidade-nome') ?? ''; } catch { /* */ } ($('opt-nome') as HTMLInputElement).value = n; }
     // câmera de frente para o boneco
     this.savedCam = { yaw: this.cam.yaw, pitch: this.cam.pitch, dist: this.cam.dist };
     const wide = innerWidth > 640;
@@ -249,7 +263,23 @@ export class Game {
     this.lookDrop = wide ? 0 : 1.9;
     this.snapCam = true;
   }
+  private nomeSalvo() {
+    let n = ''; try { n = localStorage.getItem('cidade-nome') ?? ''; } catch { /* */ }
+    return this.nomeValido(n) ?? 'Visitante ' + Math.floor(1000 + Math.random() * 9000);
+  }
+  /** só aceita apelidos que existem na cidade (evita nomes ofensivos inventados) */
+  private nomeValido(n: string) {
+    const m = this.data.members.find((x) => x.displayName.toLowerCase() === n.trim().toLowerCase());
+    return m && !BLOQUEADOS.includes(m.displayName) ? m.displayName : null;
+  }
+  private toast(titulo: string, texto: string) {
+    $('toast-title').textContent = titulo; $('toast-text').textContent = texto;
+    $('toast').hidden = false; this.toastT = 5;
+  }
   private closeCustom() {
+    const nv = this.nomeValido(($('opt-nome') as HTMLInputElement).value);
+    if (nv) { try { localStorage.setItem('cidade-nome', nv); } catch { /* */ } this.online.setNome(nv); }
+    this.online.outfitMudou();
     this.closeModal('custom');
     this.lookDrop = 0;
     if (this.savedCam) Object.assign(this.cam, this.savedCam);
@@ -688,7 +718,8 @@ export class Game {
         this.jumpY = Math.max(0, this.jumpY + this.jumpV * dt);
         if (this.jumpY === 0) this.jumpV = 0;
       }
-      const gy = groundHeight(this.pos.x, this.pos.z);
+      const fora = Math.max(Math.abs(this.pos.x), Math.abs(this.pos.z)) > this.city.half + 0.5;
+      const gy = fora ? -0.05 : groundHeight(this.pos.x, this.pos.z);
       this.pos.y += (gy - this.pos.y) * Math.min(1, dt * 14);
       this.cam.target.lerp(new THREE.Vector3(this.pos.x, this.pos.y + 1.5, this.pos.z), Math.min(1, dt * 10));
       this.placeRigCamera();
@@ -735,6 +766,18 @@ export class Game {
     this.avatar.root.position.y += this.jumpY;
     this.avatar.root.rotation.y = this.rotY;
     this.avatar.animate(dt, this.speed, t, this.jumpY > 0.02);
+    this.eggs.update(dt, t);
+    this.online.update(dt, t, this.avatar.root.position, this.rotY, this.speed);
+    const egg = this.mode === 'play' ? this.eggs.near(this.pos) : null;
+    if (egg && egg.id !== this.eggAtual) {
+      let achados: string[] = []; try { achados = JSON.parse(localStorage.getItem('cidade-eggs') ?? '[]'); } catch { /* */ }
+      if (!achados.includes(egg.id)) achados.push(egg.id);
+      try { localStorage.setItem('cidade-eggs', JSON.stringify(achados)); } catch { /* */ }
+      this.toast(`${egg.titulo} · easter egg ${achados.length}/${this.eggs.eggs.length}`, egg.texto);
+      this.sfx.click();
+    }
+    this.eggAtual = egg?.id ?? '';
+    if (this.toastT > 0) { this.toastT -= dt; if (this.toastT <= 0) $('toast').hidden = true; }
 
     // ação contextual e botão de repetir
     const near = this.mode === 'play' && !this.modal && this.nearGift();
