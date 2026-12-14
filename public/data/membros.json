@@ -1,0 +1,1482 @@
+{
+ "version": 1,
+ "nextHouse": 296,
+ "nextLot": 295,
+ "members": [
+  {
+   "houseId": "casa-0001",
+   "displayName": "sousa.x7",
+   "lotIndex": 0
+  },
+  {
+   "houseId": "casa-0002",
+   "displayName": "FACADAZZ",
+   "lotIndex": 1
+  },
+  {
+   "houseId": "casa-0003",
+   "displayName": "Felipehxyy",
+   "lotIndex": 2
+  },
+  {
+   "houseId": "casa-0004",
+   "displayName": "_rhzin",
+   "lotIndex": 3
+  },
+  {
+   "houseId": "casa-0005",
+   "displayName": "BRK",
+   "lotIndex": 4
+  },
+  {
+   "houseId": "casa-0006",
+   "displayName": "Castiel",
+   "lotIndex": 5
+  },
+  {
+   "houseId": "casa-0007",
+   "displayName": "system3007",
+   "lotIndex": 6
+  },
+  {
+   "houseId": "casa-0008",
+   "displayName": "Betano",
+   "lotIndex": 7
+  },
+  {
+   "houseId": "casa-0009",
+   "displayName": "QUAGG",
+   "lotIndex": 8
+  },
+  {
+   "houseId": "casa-0010",
+   "displayName": "Anthony_#$",
+   "lotIndex": 9
+  },
+  {
+   "houseId": "casa-0011",
+   "displayName": "kl2jogo2",
+   "lotIndex": 10
+  },
+  {
+   "houseId": "casa-0012",
+   "displayName": "marcos",
+   "lotIndex": 11
+  },
+  {
+   "houseId": "casa-0013",
+   "displayName": "German",
+   "lotIndex": 12
+  },
+  {
+   "houseId": "casa-0014",
+   "displayName": "sigma boy and urso boy",
+   "lotIndex": 13
+  },
+  {
+   "houseId": "casa-0015",
+   "displayName": "Tiago da Silva",
+   "lotIndex": 14
+  },
+  {
+   "houseId": "casa-0016",
+   "displayName": "Nicholas",
+   "lotIndex": 15
+  },
+  {
+   "houseId": "casa-0017",
+   "displayName": "Canoa Furada",
+   "lotIndex": 16
+  },
+  {
+   "houseId": "casa-0018",
+   "displayName": "SouzaRL",
+   "lotIndex": 17
+  },
+  {
+   "houseId": "casa-0019",
+   "displayName": "Xogúm",
+   "lotIndex": 18
+  },
+  {
+   "houseId": "casa-0020",
+   "displayName": "l7",
+   "lotIndex": 19
+  },
+  {
+   "houseId": "casa-0021",
+   "displayName": "Ofc_Silvazx",
+   "lotIndex": 20
+  },
+  {
+   "houseId": "casa-0022",
+   "displayName": "teixeira",
+   "lotIndex": 21
+  },
+  {
+   "houseId": "casa-0023",
+   "displayName": "Tehzim",
+   "lotIndex": 22
+  },
+  {
+   "houseId": "casa-0024",
+   "displayName": "TOM",
+   "lotIndex": 23
+  },
+  {
+   "houseId": "casa-0025",
+   "displayName": "Carioca",
+   "lotIndex": 24
+  },
+  {
+   "houseId": "casa-0026",
+   "displayName": "КЛЕЙТОН 👑",
+   "lotIndex": 25
+  },
+  {
+   "houseId": "casa-0027",
+   "displayName": "progressmgz",
+   "lotIndex": 26
+  },
+  {
+   "houseId": "casa-0028",
+   "displayName": "Sulin",
+   "lotIndex": 27
+  },
+  {
+   "houseId": "casa-0029",
+   "displayName": "PL",
+   "lotIndex": 28
+  },
+  {
+   "houseId": "casa-0030",
+   "displayName": "Edu3D",
+   "lotIndex": 29
+  },
+  {
+   "houseId": "casa-0031",
+   "displayName": "🫧Yuke 🫧",
+   "lotIndex": 30
+  },
+  {
+   "houseId": "casa-0032",
+   "displayName": "artur",
+   "lotIndex": 31
+  },
+  {
+   "houseId": "casa-0033",
+   "displayName": "peter_grifin2364",
+   "lotIndex": 32
+  },
+  {
+   "houseId": "casa-0034",
+   "displayName": "Gorilliz Gamer",
+   "lotIndex": 33
+  },
+  {
+   "houseId": "casa-0035",
+   "displayName": "PH",
+   "lotIndex": 34
+  },
+  {
+   "houseId": "casa-0036",
+   "displayName": "dogaolok0",
+   "lotIndex": 35
+  },
+  {
+   "houseId": "casa-0037",
+   "displayName": "Savage",
+   "lotIndex": 36
+  },
+  {
+   "houseId": "casa-0038",
+   "displayName": "dhemis",
+   "lotIndex": 37
+  },
+  {
+   "houseId": "casa-0039",
+   "displayName": ".",
+   "lotIndex": 38
+  },
+  {
+   "houseId": "casa-0040",
+   "displayName": "samuel",
+   "lotIndex": 39
+  },
+  {
+   "houseId": "casa-0041",
+   "displayName": "هندي",
+   "lotIndex": 40
+  },
+  {
+   "houseId": "casa-0042",
+   "displayName": "Soi_zackki",
+   "lotIndex": 41
+  },
+  {
+   "houseId": "casa-0043",
+   "displayName": "deeboa",
+   "lotIndex": 42
+  },
+  {
+   "houseId": "casa-0044",
+   "displayName": "Kush",
+   "lotIndex": 43
+  },
+  {
+   "houseId": "casa-0045",
+   "displayName": "Arthu07",
+   "lotIndex": 44
+  },
+  {
+   "houseId": "casa-0046",
+   "displayName": "⩇⩇:⩇⩇",
+   "lotIndex": 45
+  },
+  {
+   "houseId": "casa-0047",
+   "displayName": "꒰ঌ 𝒯𝒽ℯ 𝓅ℯ𝓇𝒻ℯ𝒸𝓉(aly) 𑣲⋆࣪",
+   "lotIndex": 46
+  },
+  {
+   "houseId": "casa-0048",
+   "displayName": "Patritos",
+   "lotIndex": 47
+  },
+  {
+   "houseId": "casa-0049",
+   "displayName": "حَرْف",
+   "lotIndex": 48
+  },
+  {
+   "houseId": "casa-0050",
+   "displayName": "Torresxz",
+   "lotIndex": 49
+  },
+  {
+   "houseId": "casa-0051",
+   "displayName": "Queiroz",
+   "lotIndex": 50
+  },
+  {
+   "houseId": "casa-0052",
+   "displayName": "hazor07",
+   "lotIndex": 51
+  },
+  {
+   "houseId": "casa-0053",
+   "displayName": "Pato_de_terno",
+   "lotIndex": 52
+  },
+  {
+   "houseId": "casa-0054",
+   "displayName": "King Patão",
+   "lotIndex": 53
+  },
+  {
+   "houseId": "casa-0055",
+   "displayName": "Alerandro202",
+   "lotIndex": 54
+  },
+  {
+   "houseId": "casa-0056",
+   "displayName": "zerocal",
+   "lotIndex": 55
+  },
+  {
+   "houseId": "casa-0057",
+   "displayName": "Havoki",
+   "lotIndex": 56
+  },
+  {
+   "houseId": "casa-0058",
+   "displayName": "Havoki",
+   "lotIndex": 57
+  },
+  {
+   "houseId": "casa-0059",
+   "displayName": "Vnmobreki",
+   "lotIndex": 58
+  },
+  {
+   "houseId": "casa-0060",
+   "displayName": "ISAKE",
+   "lotIndex": 59
+  },
+  {
+   "houseId": "casa-0061",
+   "displayName": "2k26",
+   "lotIndex": 60
+  },
+  {
+   "houseId": "casa-0062",
+   "displayName": "Gifnis",
+   "lotIndex": 61
+  },
+  {
+   "houseId": "casa-0063",
+   "displayName": "wlt007",
+   "lotIndex": 62
+  },
+  {
+   "houseId": "casa-0064",
+   "displayName": "Eo_tal_do11",
+   "lotIndex": 63
+  },
+  {
+   "houseId": "casa-0065",
+   "displayName": "Paulo",
+   "lotIndex": 64
+  },
+  {
+   "houseId": "casa-0066",
+   "displayName": "APOSENTADOBR",
+   "lotIndex": 65
+  },
+  {
+   "houseId": "casa-0067",
+   "displayName": "Ba",
+   "lotIndex": 66
+  },
+  {
+   "houseId": "casa-0068",
+   "displayName": "𝗠𝗔𝗥𝗦𝗘𝗟𝗛𝗔 ☮",
+   "lotIndex": 67
+  },
+  {
+   "houseId": "casa-0069",
+   "displayName": "Lk",
+   "lotIndex": 68
+  },
+  {
+   "houseId": "casa-0070",
+   "displayName": "RENAN Onfroy",
+   "lotIndex": 69
+  },
+  {
+   "houseId": "casa-0071",
+   "displayName": "!Kzinn×⁷",
+   "lotIndex": 70
+  },
+  {
+   "houseId": "casa-0072",
+   "displayName": "King",
+   "lotIndex": 71
+  },
+  {
+   "houseId": "casa-0073",
+   "displayName": "King",
+   "lotIndex": 72
+  },
+  {
+   "houseId": "casa-0074",
+   "displayName": "Andrejunior",
+   "lotIndex": 73
+  },
+  {
+   "houseId": "casa-0075",
+   "displayName": "Paulo235",
+   "lotIndex": 74
+  },
+  {
+   "houseId": "casa-0076",
+   "displayName": "Koro_Ballack",
+   "lotIndex": 75
+  },
+  {
+   "houseId": "casa-0077",
+   "displayName": "Kenkern",
+   "lotIndex": 76
+  },
+  {
+   "houseId": "casa-0078",
+   "displayName": "! santana",
+   "lotIndex": 77
+  },
+  {
+   "houseId": "casa-0079",
+   "displayName": "ReD_",
+   "lotIndex": 78
+  },
+  {
+   "houseId": "casa-0080",
+   "displayName": "Vini",
+   "lotIndex": 79
+  },
+  {
+   "houseId": "casa-0081",
+   "displayName": "aonascebani",
+   "lotIndex": 80
+  },
+  {
+   "houseId": "casa-0082",
+   "displayName": "Dark",
+   "lotIndex": 81
+  },
+  {
+   "houseId": "casa-0083",
+   "displayName": "Dark",
+   "lotIndex": 82
+  },
+  {
+   "houseId": "casa-0084",
+   "displayName": "Madx",
+   "lotIndex": 83
+  },
+  {
+   "houseId": "casa-0085",
+   "displayName": "Dippo",
+   "lotIndex": 84
+  },
+  {
+   "houseId": "casa-0086",
+   "displayName": "Feqx",
+   "lotIndex": 85
+  },
+  {
+   "houseId": "casa-0087",
+   "displayName": "Đïøž€řå 🇧🇷",
+   "lotIndex": 86
+  },
+  {
+   "houseId": "casa-0088",
+   "displayName": "ディバラ 💉",
+   "lotIndex": 87
+  },
+  {
+   "houseId": "casa-0089",
+   "displayName": "Rpbnelson",
+   "lotIndex": 88
+  },
+  {
+   "houseId": "casa-0090",
+   "displayName": "gilpilotoBR",
+   "lotIndex": 89
+  },
+  {
+   "houseId": "casa-0091",
+   "displayName": "EduardoSchmidt",
+   "lotIndex": 90
+  },
+  {
+   "houseId": "casa-0092",
+   "displayName": "Due",
+   "lotIndex": 91
+  },
+  {
+   "houseId": "casa-0093",
+   "displayName": "henryslakkkk",
+   "lotIndex": 92
+  },
+  {
+   "houseId": "casa-0094",
+   "displayName": "José Victor",
+   "lotIndex": 93
+  },
+  {
+   "houseId": "casa-0095",
+   "displayName": "Fz",
+   "lotIndex": 94
+  },
+  {
+   "houseId": "casa-0096",
+   "displayName": "cx",
+   "lotIndex": 95
+  },
+  {
+   "houseId": "casa-0097",
+   "displayName": "Marcos Rodrigues",
+   "lotIndex": 96
+  },
+  {
+   "houseId": "casa-0098",
+   "displayName": "wellyson",
+   "lotIndex": 97
+  },
+  {
+   "houseId": "casa-0099",
+   "displayName": "𝕯𝖆𝖗𝖐 𝕬𝖓𝖌𝖊𝖑",
+   "lotIndex": 98
+  },
+  {
+   "houseId": "casa-0100",
+   "displayName": "Dom",
+   "lotIndex": 99
+  },
+  {
+   "houseId": "casa-0101",
+   "displayName": "yjyjyyyt",
+   "lotIndex": 100
+  },
+  {
+   "houseId": "casa-0102",
+   "displayName": "𝑵𝒆𝒙𝒐𝒓𝒂 𝑿",
+   "lotIndex": 101
+  },
+  {
+   "houseId": "casa-0103",
+   "displayName": "FFzin",
+   "lotIndex": 102
+  },
+  {
+   "houseId": "casa-0104",
+   "displayName": "Gabzrwq",
+   "lotIndex": 103
+  },
+  {
+   "houseId": "casa-0105",
+   "displayName": "Fredaodi",
+   "lotIndex": 104
+  },
+  {
+   "houseId": "casa-0106",
+   "displayName": "⃝",
+   "lotIndex": 105
+  },
+  {
+   "houseId": "casa-0107",
+   "displayName": "Moon",
+   "lotIndex": 106
+  },
+  {
+   "houseId": "casa-0108",
+   "displayName": "Froxo",
+   "lotIndex": 107
+  },
+  {
+   "houseId": "casa-0109",
+   "displayName": "Purikuru",
+   "lotIndex": 108
+  },
+  {
+   "houseId": "casa-0110",
+   "displayName": "⃟",
+   "lotIndex": 109
+  },
+  {
+   "houseId": "casa-0111",
+   "displayName": "Lemoxz_011",
+   "lotIndex": 110
+  },
+  {
+   "houseId": "casa-0112",
+   "displayName": "312927",
+   "lotIndex": 111
+  },
+  {
+   "houseId": "casa-0113",
+   "displayName": "neufxt",
+   "lotIndex": 112
+  },
+  {
+   "houseId": "casa-0114",
+   "displayName": "Ksksksk",
+   "lotIndex": 113
+  },
+  {
+   "houseId": "casa-0115",
+   "displayName": "Shaykie",
+   "lotIndex": 114
+  },
+  {
+   "houseId": "casa-0116",
+   "displayName": "Swipe Area Games",
+   "lotIndex": 115
+  },
+  {
+   "houseId": "casa-0117",
+   "displayName": "Josa",
+   "lotIndex": 116
+  },
+  {
+   "houseId": "casa-0118",
+   "displayName": "NEXZ",
+   "lotIndex": 117
+  },
+  {
+   "houseId": "casa-0119",
+   "displayName": "dk",
+   "lotIndex": 118
+  },
+  {
+   "houseId": "casa-0120",
+   "displayName": "D4RK",
+   "lotIndex": 119
+  },
+  {
+   "houseId": "casa-0121",
+   "displayName": "Rlkpsico",
+   "lotIndex": 120
+  },
+  {
+   "houseId": "casa-0122",
+   "displayName": "Jean PI",
+   "lotIndex": 121
+  },
+  {
+   "houseId": "casa-0123",
+   "displayName": "!Pereira",
+   "lotIndex": 122
+  },
+  {
+   "houseId": "casa-0124",
+   "displayName": "Tiamats",
+   "lotIndex": 123
+  },
+  {
+   "houseId": "casa-0125",
+   "displayName": "Mattheus.m.f.b",
+   "lotIndex": 124
+  },
+  {
+   "houseId": "casa-0126",
+   "displayName": "[BBC]-Badboy-MestreKama",
+   "lotIndex": 125
+  },
+  {
+   "houseId": "casa-0127",
+   "displayName": "phz",
+   "lotIndex": 126
+  },
+  {
+   "houseId": "casa-0128",
+   "displayName": "Alex",
+   "lotIndex": 127
+  },
+  {
+   "houseId": "casa-0129",
+   "displayName": "Alex",
+   "lotIndex": 128
+  },
+  {
+   "houseId": "casa-0130",
+   "displayName": "LC",
+   "lotIndex": 129
+  },
+  {
+   "houseId": "casa-0131",
+   "displayName": "rk",
+   "lotIndex": 130
+  },
+  {
+   "houseId": "casa-0132",
+   "displayName": "aTENON",
+   "lotIndex": 131
+  },
+  {
+   "houseId": "casa-0133",
+   "displayName": "D3STR0IY",
+   "lotIndex": 132
+  },
+  {
+   "houseId": "casa-0134",
+   "displayName": "Raynan",
+   "lotIndex": 133
+  },
+  {
+   "houseId": "casa-0135",
+   "displayName": "rickzinhokkkj",
+   "lotIndex": 134
+  },
+  {
+   "houseId": "casa-0136",
+   "displayName": "Nicolau Alberto",
+   "lotIndex": 135
+  },
+  {
+   "houseId": "casa-0137",
+   "displayName": "Jotinha014",
+   "lotIndex": 136
+  },
+  {
+   "houseId": "casa-0138",
+   "displayName": "Silva7",
+   "lotIndex": 137
+  },
+  {
+   "houseId": "casa-0139",
+   "displayName": "bay",
+   "lotIndex": 138
+  },
+  {
+   "houseId": "casa-0140",
+   "displayName": "Darkzinxs",
+   "lotIndex": 139
+  },
+  {
+   "houseId": "casa-0141",
+   "displayName": "Rian",
+   "lotIndex": 140
+  },
+  {
+   "houseId": "casa-0142",
+   "displayName": "Galego",
+   "lotIndex": 141
+  },
+  {
+   "houseId": "casa-0143",
+   "displayName": "ice",
+   "lotIndex": 142
+  },
+  {
+   "houseId": "casa-0144",
+   "displayName": "Pedro",
+   "lotIndex": 143
+  },
+  {
+   "houseId": "casa-0145",
+   "displayName": "Rafinha",
+   "lotIndex": 144
+  },
+  {
+   "houseId": "casa-0146",
+   "displayName": "felipe",
+   "lotIndex": 145
+  },
+  {
+   "houseId": "casa-0147",
+   "displayName": "A&P",
+   "lotIndex": 146
+  },
+  {
+   "houseId": "casa-0148",
+   "displayName": "MEDEIROS",
+   "lotIndex": 147
+  },
+  {
+   "houseId": "casa-0149",
+   "displayName": "Leonardo",
+   "lotIndex": 148
+  },
+  {
+   "houseId": "casa-0150",
+   "displayName": "Maiccom",
+   "lotIndex": 149
+  },
+  {
+   "houseId": "casa-0151",
+   "displayName": "adrng",
+   "lotIndex": 150
+  },
+  {
+   "houseId": "casa-0152",
+   "displayName": "NandoK",
+   "lotIndex": 151
+  },
+  {
+   "houseId": "casa-0153",
+   "displayName": "God_supreme",
+   "lotIndex": 152
+  },
+  {
+   "houseId": "casa-0154",
+   "displayName": "Yuri Cardoso",
+   "lotIndex": 153
+  },
+  {
+   "houseId": "casa-0155",
+   "displayName": "Nunesdgz",
+   "lotIndex": 154
+  },
+  {
+   "houseId": "casa-0156",
+   "displayName": "Raelzin.nx",
+   "lotIndex": 155
+  },
+  {
+   "houseId": "casa-0157",
+   "displayName": "vilorde",
+   "lotIndex": 156
+  },
+  {
+   "houseId": "casa-0158",
+   "displayName": "Crow veio",
+   "lotIndex": 157
+  },
+  {
+   "houseId": "casa-0159",
+   "displayName": "Kronnos",
+   "lotIndex": 158
+  },
+  {
+   "houseId": "casa-0160",
+   "displayName": "ntfov",
+   "lotIndex": 159
+  },
+  {
+   "houseId": "casa-0161",
+   "displayName": "Matheus",
+   "lotIndex": 160
+  },
+  {
+   "houseId": "casa-0162",
+   "displayName": "Usador de bypass",
+   "lotIndex": 161
+  },
+  {
+   "houseId": "casa-0163",
+   "displayName": "Obcent",
+   "lotIndex": 162
+  },
+  {
+   "houseId": "casa-0164",
+   "displayName": "Overgreed",
+   "lotIndex": 163
+  },
+  {
+   "houseId": "casa-0165",
+   "displayName": "KAYKY068",
+   "lotIndex": 164
+  },
+  {
+   "houseId": "casa-0166",
+   "displayName": "José=fxtete",
+   "lotIndex": 165
+  },
+  {
+   "houseId": "casa-0167",
+   "displayName": "Deibson Alencar",
+   "lotIndex": 166
+  },
+  {
+   "houseId": "casa-0168",
+   "displayName": "Pixelsamu",
+   "lotIndex": 167
+  },
+  {
+   "houseId": "casa-0169",
+   "displayName": "Th Dev",
+   "lotIndex": 168
+  },
+  {
+   "houseId": "casa-0170",
+   "displayName": "Eduardo K",
+   "lotIndex": 169
+  },
+  {
+   "houseId": "casa-0171",
+   "displayName": "Madarazinho",
+   "lotIndex": 170
+  },
+  {
+   "houseId": "casa-0172",
+   "displayName": "Tiaago",
+   "lotIndex": 171
+  },
+  {
+   "houseId": "casa-0173",
+   "displayName": "ianCarlos",
+   "lotIndex": 172
+  },
+  {
+   "houseId": "casa-0174",
+   "displayName": "ईगल",
+   "lotIndex": 173
+  },
+  {
+   "houseId": "casa-0175",
+   "displayName": "faltsbr01",
+   "lotIndex": 174
+  },
+  {
+   "houseId": "casa-0176",
+   "displayName": "etozero",
+   "lotIndex": 175
+  },
+  {
+   "houseId": "casa-0177",
+   "displayName": "DIAAS DELAS 123",
+   "lotIndex": 176
+  },
+  {
+   "houseId": "casa-0178",
+   "displayName": "Kikoff",
+   "lotIndex": 177
+  },
+  {
+   "houseId": "casa-0179",
+   "displayName": "Fabricio",
+   "lotIndex": 178
+  },
+  {
+   "houseId": "casa-0180",
+   "displayName": "nopp",
+   "lotIndex": 179
+  },
+  {
+   "houseId": "casa-0181",
+   "displayName": "RENATONSIO",
+   "lotIndex": 180
+  },
+  {
+   "houseId": "casa-0182",
+   "displayName": "xçkencohedhj",
+   "lotIndex": 181
+  },
+  {
+   "houseId": "casa-0183",
+   "displayName": "Kira Fumetsu",
+   "lotIndex": 182
+  },
+  {
+   "houseId": "casa-0184",
+   "displayName": "MasatoCollectorDGDC",
+   "lotIndex": 183
+  },
+  {
+   "houseId": "casa-0185",
+   "displayName": "Souza",
+   "lotIndex": 184
+  },
+  {
+   "houseId": "casa-0186",
+   "displayName": "PedrottyDesign",
+   "lotIndex": 185
+  },
+  {
+   "houseId": "casa-0187",
+   "displayName": "Lucas | lives",
+   "lotIndex": 186
+  },
+  {
+   "houseId": "casa-0188",
+   "displayName": "Sakana",
+   "lotIndex": 187
+  },
+  {
+   "houseId": "casa-0189",
+   "displayName": "Jsjsjsjsuu909",
+   "lotIndex": 188
+  },
+  {
+   "houseId": "casa-0190",
+   "displayName": "Joao carlos",
+   "lotIndex": 189
+  },
+  {
+   "houseId": "casa-0191",
+   "displayName": "FOMINHAx",
+   "lotIndex": 190
+  },
+  {
+   "houseId": "casa-0192",
+   "displayName": "sergioadriel.",
+   "lotIndex": 191
+  },
+  {
+   "houseId": "casa-0193",
+   "displayName": "LUCAS",
+   "lotIndex": 192
+  },
+  {
+   "houseId": "casa-0194",
+   "displayName": "Carlos Henrique",
+   "lotIndex": 193
+  },
+  {
+   "houseId": "casa-0195",
+   "displayName": "Artur",
+   "lotIndex": 194
+  },
+  {
+   "houseId": "casa-0196",
+   "displayName": "Comedor de trans",
+   "lotIndex": 195
+  },
+  {
+   "houseId": "casa-0197",
+   "displayName": "Zarabatana sombria",
+   "lotIndex": 196
+  },
+  {
+   "houseId": "casa-0198",
+   "displayName": "Allan Andrade",
+   "lotIndex": 197
+  },
+  {
+   "houseId": "casa-0199",
+   "displayName": "david",
+   "lotIndex": 198
+  },
+  {
+   "houseId": "casa-0200",
+   "displayName": "ruan062628",
+   "lotIndex": 199
+  },
+  {
+   "houseId": "casa-0201",
+   "displayName": "Pelota",
+   "lotIndex": 200
+  },
+  {
+   "houseId": "casa-0202",
+   "displayName": "Sartiro",
+   "lotIndex": 201
+  },
+  {
+   "houseId": "casa-0203",
+   "displayName": "Vinii",
+   "lotIndex": 202
+  },
+  {
+   "houseId": "casa-0204",
+   "displayName": "👑 TODDYXX👾",
+   "lotIndex": 203
+  },
+  {
+   "houseId": "casa-0205",
+   "displayName": "sth",
+   "lotIndex": 204
+  },
+  {
+   "houseId": "casa-0206",
+   "displayName": "Mateus Lima",
+   "lotIndex": 205
+  },
+  {
+   "houseId": "casa-0207",
+   "displayName": "EoAJ 🐊",
+   "lotIndex": 206
+  },
+  {
+   "houseId": "casa-0208",
+   "displayName": "cristiano",
+   "lotIndex": 207
+  },
+  {
+   "houseId": "casa-0209",
+   "displayName": "dudacaldass",
+   "lotIndex": 208
+  },
+  {
+   "houseId": "casa-0210",
+   "displayName": "Darkmeliodas",
+   "lotIndex": 209
+  },
+  {
+   "houseId": "casa-0211",
+   "displayName": "Serpa",
+   "lotIndex": 210
+  },
+  {
+   "houseId": "casa-0212",
+   "displayName": "For3ver 300K",
+   "lotIndex": 211
+  },
+  {
+   "houseId": "casa-0213",
+   "displayName": "yt_naldo_play_ff",
+   "lotIndex": 212
+  },
+  {
+   "houseId": "casa-0214",
+   "displayName": "silva ama loiras",
+   "lotIndex": 213
+  },
+  {
+   "houseId": "casa-0215",
+   "displayName": "Eng_williansanches",
+   "lotIndex": 214
+  },
+  {
+   "houseId": "casa-0216",
+   "displayName": "JEIKSOM",
+   "lotIndex": 215
+  },
+  {
+   "houseId": "casa-0217",
+   "displayName": "pedroo_hnq",
+   "lotIndex": 216
+  },
+  {
+   "houseId": "casa-0218",
+   "displayName": "PIERRY CAMARGo",
+   "lotIndex": 217
+  },
+  {
+   "houseId": "casa-0219",
+   "displayName": "Rafa_Drift",
+   "lotIndex": 218
+  },
+  {
+   "houseId": "casa-0220",
+   "displayName": "lipezeira",
+   "lotIndex": 219
+  },
+  {
+   "houseId": "casa-0221",
+   "displayName": "diguinhovl",
+   "lotIndex": 220
+  },
+  {
+   "houseId": "casa-0222",
+   "displayName": "0FPS",
+   "lotIndex": 221
+  },
+  {
+   "houseId": "casa-0223",
+   "displayName": "ｓａｎｔｏｓ ｏ ｌｏｕｃｏ",
+   "lotIndex": 222
+  },
+  {
+   "houseId": "casa-0224",
+   "displayName": "NANDIN",
+   "lotIndex": 223
+  },
+  {
+   "houseId": "casa-0225",
+   "displayName": "tcriafx_19678",
+   "lotIndex": 224
+  },
+  {
+   "houseId": "casa-0226",
+   "displayName": "TNzada",
+   "lotIndex": 225
+  },
+  {
+   "houseId": "casa-0227",
+   "displayName": "YokiUmp",
+   "lotIndex": 226
+  },
+  {
+   "houseId": "casa-0228",
+   "displayName": "naicolas",
+   "lotIndex": 227
+  },
+  {
+   "houseId": "casa-0229",
+   "displayName": "Lucas Calderaro",
+   "lotIndex": 228
+  },
+  {
+   "houseId": "casa-0230",
+   "displayName": "Nicolas dev studio",
+   "lotIndex": 229
+  },
+  {
+   "houseId": "casa-0231",
+   "displayName": "MANOJC",
+   "lotIndex": 230
+  },
+  {
+   "houseId": "casa-0232",
+   "displayName": "IronHeart!",
+   "lotIndex": 231
+  },
+  {
+   "houseId": "casa-0233",
+   "displayName": "Unknown",
+   "lotIndex": 232
+  },
+  {
+   "houseId": "casa-0234",
+   "displayName": "JOTAPE",
+   "lotIndex": 233
+  },
+  {
+   "houseId": "casa-0235",
+   "displayName": "Mitram80",
+   "lotIndex": 234
+  },
+  {
+   "houseId": "casa-0236",
+   "displayName": "emanuelgs73_22820",
+   "lotIndex": 235
+  },
+  {
+   "houseId": "casa-0237",
+   "displayName": "lobo guarana",
+   "lotIndex": 236
+  },
+  {
+   "houseId": "casa-0238",
+   "displayName": "Bruno",
+   "lotIndex": 237
+  },
+  {
+   "houseId": "casa-0239",
+   "displayName": "joãozinho",
+   "lotIndex": 238
+  },
+  {
+   "houseId": "casa-0240",
+   "displayName": "Portuga Humilde",
+   "lotIndex": 239
+  },
+  {
+   "houseId": "casa-0241",
+   "displayName": "V",
+   "lotIndex": 240
+  },
+  {
+   "houseId": "casa-0242",
+   "displayName": "Buyu",
+   "lotIndex": 241
+  },
+  {
+   "houseId": "casa-0243",
+   "displayName": "oficina_de_jogos",
+   "lotIndex": 242
+  },
+  {
+   "houseId": "casa-0244",
+   "displayName": "U_O",
+   "lotIndex": 243
+  },
+  {
+   "houseId": "casa-0245",
+   "displayName": "乂卂ᐯ丂ᗪ卂尺Ҝ",
+   "lotIndex": 244
+  },
+  {
+   "houseId": "casa-0246",
+   "displayName": "vtu_oo",
+   "lotIndex": 245
+  },
+  {
+   "houseId": "casa-0247",
+   "displayName": "Hercules",
+   "lotIndex": 246
+  },
+  {
+   "houseId": "casa-0248",
+   "displayName": "Dkツ",
+   "lotIndex": 247
+  },
+  {
+   "houseId": "casa-0249",
+   "displayName": "king",
+   "lotIndex": 248
+  },
+  {
+   "houseId": "casa-0250",
+   "displayName": "Fenyx先輩",
+   "lotIndex": 249
+  },
+  {
+   "houseId": "casa-0251",
+   "displayName": "IIBERTOX",
+   "lotIndex": 250
+  },
+  {
+   "houseId": "casa-0252",
+   "displayName": "Don_Heavy",
+   "lotIndex": 251
+  },
+  {
+   "houseId": "casa-0253",
+   "displayName": "Blessed",
+   "lotIndex": 252
+  },
+  {
+   "houseId": "casa-0254",
+   "displayName": "yuld",
+   "lotIndex": 253
+  },
+  {
+   "houseId": "casa-0255",
+   "displayName": "NexplayTTK",
+   "lotIndex": 254
+  },
+  {
+   "houseId": "casa-0256",
+   "displayName": "Loudes",
+   "lotIndex": 255
+  },
+  {
+   "houseId": "casa-0257",
+   "displayName": "mnz ON GTA VI",
+   "lotIndex": 256
+  },
+  {
+   "houseId": "casa-0258",
+   "displayName": "Atn_lz",
+   "lotIndex": 257
+  },
+  {
+   "houseId": "casa-0259",
+   "displayName": "PedroPH",
+   "lotIndex": 258
+  },
+  {
+   "houseId": "casa-0260",
+   "displayName": "mye",
+   "lotIndex": 259
+  },
+  {
+   "houseId": "casa-0261",
+   "displayName": "[ADN] Bxn 🇵🇹",
+   "lotIndex": 260
+  },
+  {
+   "houseId": "casa-0262",
+   "displayName": "a",
+   "lotIndex": 261
+  },
+  {
+   "houseId": "casa-0263",
+   "displayName": "🩸ܔܛܔܔܛܔ",
+   "lotIndex": 262
+  },
+  {
+   "houseId": "casa-0264",
+   "displayName": "MadCow",
+   "lotIndex": 263
+  },
+  {
+   "houseId": "casa-0265",
+   "displayName": "The MDK",
+   "lotIndex": 264
+  },
+  {
+   "houseId": "casa-0266",
+   "displayName": "Son LEviMXA :)",
+   "lotIndex": 265
+  },
+  {
+   "houseId": "casa-0267",
+   "displayName": "SEO / BLECK",
+   "lotIndex": 266
+  },
+  {
+   "houseId": "casa-0268",
+   "displayName": "gabriel9864448",
+   "lotIndex": 267
+  },
+  {
+   "houseId": "casa-0269",
+   "displayName": "fabricioplays",
+   "lotIndex": 268
+  },
+  {
+   "houseId": "casa-0270",
+   "displayName": "Pati",
+   "lotIndex": 269
+  },
+  {
+   "houseId": "casa-0271",
+   "displayName": "BISNAGA YT",
+   "lotIndex": 270
+  },
+  {
+   "houseId": "casa-0272",
+   "displayName": "contador",
+   "lotIndex": 271
+  },
+  {
+   "houseId": "casa-0273",
+   "displayName": "Pumpkin",
+   "lotIndex": 272
+  },
+  {
+   "houseId": "casa-0274",
+   "displayName": "Libra",
+   "lotIndex": 273
+  },
+  {
+   "houseId": "casa-0275",
+   "displayName": "DIOGO",
+   "lotIndex": 274
+  },
+  {
+   "houseId": "casa-0276",
+   "displayName": "KIZUAT",
+   "lotIndex": 275
+  },
+  {
+   "houseId": "casa-0277",
+   "displayName": "Quadrinheiro",
+   "lotIndex": 276
+  },
+  {
+   "houseId": "casa-0278",
+   "displayName": "影.exe",
+   "lotIndex": 277
+  },
+  {
+   "houseId": "casa-0279",
+   "displayName": "Lcw_saci",
+   "lotIndex": 278
+  },
+  {
+   "houseId": "casa-0280",
+   "displayName": "Márcio.00",
+   "lotIndex": 279
+  },
+  {
+   "houseId": "casa-0281",
+   "displayName": "alves",
+   "lotIndex": 280
+  },
+  {
+   "houseId": "casa-0282",
+   "displayName": "alves",
+   "lotIndex": 281
+  },
+  {
+   "houseId": "casa-0283",
+   "displayName": "s",
+   "lotIndex": 282
+  },
+  {
+   "houseId": "casa-0284",
+   "displayName": "DarkZzz 🌪️",
+   "lotIndex": 283
+  },
+  {
+   "houseId": "casa-0285",
+   "displayName": "chukuzin do ice",
+   "lotIndex": 284
+  },
+  {
+   "houseId": "casa-0286",
+   "displayName": "kashyos",
+   "lotIndex": 285
+  },
+  {
+   "houseId": "casa-0287",
+   "displayName": "Aura",
+   "lotIndex": 286
+  },
+  {
+   "houseId": "casa-0288",
+   "displayName": "Max Sillver",
+   "lotIndex": 287
+  },
+  {
+   "houseId": "casa-0289",
+   "displayName": "Astroooll",
+   "lotIndex": 288
+  },
+  {
+   "houseId": "casa-0290",
+   "displayName": "Cachorro-Azul-Pular-2026",
+   "lotIndex": 289
+  },
+  {
+   "houseId": "casa-0291",
+   "displayName": "Wilsongames01",
+   "lotIndex": 290
+  },
+  {
+   "houseId": "casa-0292",
+   "displayName": "Dan88",
+   "lotIndex": 291
+  },
+  {
+   "houseId": "casa-0293",
+   "displayName": "ZYRO 👑",
+   "lotIndex": 292
+  },
+  {
+   "houseId": "casa-0294",
+   "displayName": "Astro Amor",
+   "lotIndex": 293
+  },
+  {
+   "houseId": "casa-0295",
+   "displayName": "TATU",
+   "lotIndex": 294
+  }
+ ]
+}
