@@ -99,8 +99,22 @@ export class Game {
     this.celebration.onBurst = (x) => this.sfx.pop(x / 20);
     this.eggs = new Eggs(this.scene, this.city.half, this.city.collision);
     this.city.collision.bounds = this.city.half + 40;
-    this.online = new Online(this.scene, this.nomeSalvo(), () => this.avatar.outfit);
+    this.online = new Online(this.scene, this.nomeSalvo(), () => this.avatar.outfit, this.avatar.root);
     this.online.onCount = (n) => { const el = $('online-pill'); el.hidden = false; el.textContent = `${n} online`; };
+    this.online.onLogin = (n) => {
+      $('btn-login').hidden = true; $('btn-logout').hidden = false; $('btn-logout').title = `Sair (${n})`;
+      $('chat').hidden = false; ($('opt-nome') as HTMLInputElement).disabled = true;
+    };
+    if (CONFIG.online.url) $('btn-login').hidden = false;
+    $('btn-login').addEventListener('click', () => this.online.login());
+    $('btn-logout').addEventListener('click', () => this.online.logout());
+    const ci = $('chat-input') as HTMLInputElement;
+    ci.addEventListener('keydown', (e) => {
+      e.stopPropagation();
+      if (e.key === 'Enter') { if (this.online.enviar(ci.value)) ci.value = ''; else if (ci.value.trim()) { ci.classList.add('espera'); setTimeout(() => ci.classList.remove('espera'), 400); } }
+      if (e.key === 'Escape') ci.blur();
+    });
+    addEventListener('keydown', (e) => { if (e.key === 'Enter' && this.online.logado && !(e.target as HTMLElement)?.closest?.('input, select, textarea') && this.mode === 'play' && !this.modal) { e.preventDefault(); this.input.reset(); ci.focus(); } });
     this.online.start();
     this.scene.add(this.celebration.group);
 
@@ -278,7 +292,7 @@ export class Game {
   }
   private closeCustom() {
     const nv = this.nomeValido(($('opt-nome') as HTMLInputElement).value);
-    if (nv) { try { localStorage.setItem('cidade-nome', nv); } catch { /* */ } this.online.setNome(nv); }
+    if (nv && !this.online.logado) { try { localStorage.setItem('cidade-nome', nv); } catch { /* */ } this.online.setNome(nv); }
     this.online.outfitMudou();
     this.closeModal('custom');
     this.lookDrop = 0;

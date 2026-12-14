@@ -49,3 +49,15 @@ async function boot() {
   }
 }
 boot();
+
+// versão nova publicada: recarrega quem estiver com a antiga aberta (confere a cada 2 min)
+{
+  const atual = (document.querySelector('script[type=module][src*="assets/"]') as HTMLScriptElement | null)?.src ?? '';
+  setInterval(async () => {
+    try {
+      const html = await (await fetch('./?v=' + Date.now(), { cache: 'no-store' })).text();
+      const m = html.match(/src="([^"]*assets\/[^"]+\.js)"/);
+      if (m && atual && !atual.endsWith(m[1].replace(/^\.\//, ''))) location.reload();
+    } catch { /* offline */ }
+  }, 120000);
+}

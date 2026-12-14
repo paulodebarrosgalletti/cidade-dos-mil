@@ -172,3 +172,11 @@ body.hide-ui .jump { display: none !important; }
 .toast strong { font-family: Sora, sans-serif; font-size: 18px; color: #a3e635; }
 .toast span { font-size: 14px; opacity: .9; }
 @keyframes toastIn { from { opacity: 0; transform: translate(-50%, -12px); } }
+
+.btn.discord { background: #5865F2; color: #fff; }
+.btn.discord svg { fill: #fff; stroke: none; }
+.chat { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); z-index: 20; width: min(460px, 70vw); }
+.chat input { width: 100%; padding: 11px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,.2); background: rgba(17,17,20,.8); color: #fff; font: 500 15px Inter, sans-serif; outline: none; }
+.chat input:focus { border-color: #a3e635; }
+.chat input.espera { border-color: #e5483b; }
+body.touch .chat { bottom: 150px; }
